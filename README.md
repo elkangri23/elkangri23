@@ -25,7 +25,7 @@ Me gusta construir aplicaciones que se usan de verdad: del backend a la interfaz
 | **[A mi ritmo](https://github.com/elkangri23/A-mi-ritmo)** | Teleprompter para Android con control desde Wear OS: guiones por secciones, lectura sin conexión y manos libres para ponencias y charlas. Prototipo funcional v0.1.0. | Kotlin · Android · Wear OS |
 | **[Pasa el Testigo](https://github.com/elkangri23/pasa-el-testigo)** | Ayuda a una familia a dejar instrucciones a quien se hace cargo de una persona, mascota, vivienda, planta, vehículo u objeto durante un periodo: el creador elige qué verá cada persona y el destinatario confirma la recepción. En fase de documentación previa a la implementación. | Documentación · MVP en preparación |
 
-🌐 **En vivo:** [Meridiano-cero](https://meridianocero.laurafernandezenfermeria.com) · [Retaton](https://retaton.laurafernandezenfermeria.com)
+🌐 **En vivo:** [Meridiano-cero](https://apps.laurafernandezenfermeria.com/meridiano-cero/) · [MapaMental](https://apps.laurafernandezenfermeria.com/mapamental/) · [Retaton](https://retaton.laurafernandezenfermeria.com) · [listaCompra](https://listacompra.laurafernandezenfermeria.com)
 
 ---
 
